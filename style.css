@@ -1,4 +1,4 @@
-* {
+/* * {
   margin: 0px;
   padding: 0px;
 }
@@ -505,7 +505,6 @@ button:hover .hover-btn {
 .stay {
   position: relative;
   top: 50px;
-  /* width: 100svw; */
   height: 180px;
   display: flex;
   align-items: center;
@@ -617,4 +616,4 @@ padding: 0px 40px ;
 list-style: none;
 padding: 12px;
 justify-content: center;
-}
+} */
